@@ -1,0 +1,10 @@
+The Fibbonnaci series is a sequence where each number is sum of the two preceeding numbers, defined by a mathematical recurrencce relationship.
+
+EX: 0
+    1
+    1
+    2
+    3
+    5
+    8
+   13
